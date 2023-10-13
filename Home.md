@@ -1,1 +1,1 @@
-Welcome to the 486-final-proj wiki!
+Welcome to Team Bakers' wiki! 📖 

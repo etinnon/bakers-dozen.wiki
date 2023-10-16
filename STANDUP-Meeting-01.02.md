@@ -8,3 +8,4 @@
 * Find a place to dump everything (wiki, gist, etc.)
 * For our text notification, look at the previously created app for Trowbridges
 * Be aware of the scope
+* Change repo name to something relevant

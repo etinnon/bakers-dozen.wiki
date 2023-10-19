@@ -7,5 +7,5 @@
 <h2> Features We'd Like to Have </h2>
 
 * Photo Gallery
-* A simple form with radio buttons to differentiate size & cake styles [e.g. Bundt cake vs 
+* A simple form with radio buttons to differentiate size & cake styles [e.g. Bundt cake vs Pan]
 * Customer testimonies

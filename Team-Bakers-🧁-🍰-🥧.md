@@ -20,4 +20,4 @@ Our team consists of some awesome devs:
 
 
 ### Product Info:
-Want to learn more about our project? Read our README: https://github.com/etinnon/486-final-proj#readme
+Want to learn more about our project? Read our README: https://github.com/etinnon/bakers-dozen#readme

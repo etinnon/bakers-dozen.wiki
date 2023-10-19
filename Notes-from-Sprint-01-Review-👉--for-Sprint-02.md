@@ -3,8 +3,8 @@
 * Add ideas for what the product looks like (Pictures, wireframe, etc)
 * Add screenshots of working items (db, text/email form, etc)
 * It is okay if we have limited functionality. It might be best if we only have functionality on a standardized item vs having functionality for all items. For now, keep the scope small.  
-* Get our render working specifically tailored to our company.
-* Don't be afraid to assign code do Dr. Cumbie
+* Get our render working..specifically tailored to our company.
+* Don't be afraid to assign code to Dr. Cumbie
 * Utilize the Project board
 
 ### 🌟 Specific Recommendations 

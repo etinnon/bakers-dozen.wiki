@@ -1,6 +1,6 @@
 <h1> Sprint 02 [Oct 19 - Oct 31] </h1>
 
-**⭐<b> Tasks to be Completed </b>⭐ **
+⭐<b> Tasks to be Completed </b>⭐ 
 1. Complete structured & working "Inquiry/Request" form <br>
 2. Meet with Moon about email/text code logistics <br>
 3. Complete framework for "Welcome" & "Where Are We?" forms <br>

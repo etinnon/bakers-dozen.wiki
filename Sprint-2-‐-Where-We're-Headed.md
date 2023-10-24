@@ -9,7 +9,7 @@
 6. Have a clear idea for product layout (form, menu, etc) _"What we want on our website"_ <br>
 7. Create a functioning Render page with our info <br>
 8. Meet at least **twice** in person as a team <br>
-9. Provide screenshots of stuff that works (database, form completion feedback, text/email response)
+9. Provide screenshots of stuff that works (database, form completion feedback, text/email response) <br>
 *** tasks are listed in no specific order ***
 
 <b> In-Person Meeting Days </b> <br>

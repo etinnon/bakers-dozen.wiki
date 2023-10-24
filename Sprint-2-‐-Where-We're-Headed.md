@@ -1,11 +1,15 @@
 <h1> Sprint 02 [Oct 19 - Oct 31] </h1>
 
-<b> Tasks to be Completed </b>
+**⭐<b> Tasks to be Completed </b>⭐ **
 1. Complete structured & working "Inquiry/Request" form <br>
 2. Meet with Moon about email/text code logistics <br>
 3. Complete framework for "Welcome" & "Where Are We?" forms <br>
 4. Define and assign tasks on project board <br>
-5. Define which product components will be functional (scope)
+5. Define which product components will be functional (scope) <br>
+6. Have a clear idea for product layout (form, menu, etc) _"What we want on our website"_ <br>
+7. Create a functioning Render page with our info <br>
+8. Meet at least **twice** in person as a team <br>
+9. Provide screenshots of stuff that works (database, form completion feedback, text/email response)
 *** tasks are listed in no specific order ***
 
 <b> In-Person Meeting Days </b> <br>

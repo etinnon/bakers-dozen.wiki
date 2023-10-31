@@ -1,5 +1,7 @@
 # Spring 02.02 Standup Notes
-<h3>Meeting Date: 10/31/23 🎃 | Team Members Present: Anna, Emily, Kaibry, and Weston | Location: in class</h3>
+<h3>Meeting Date: 10/31/23 🎃 | <br>
+Team Members Present: Anna, Emily, Kaibry, and Weston |<br>
+Location: in class</h3>
 
 <br>
 <b>⭐ What We Did in Meeting: ⭐ </b> <br> <br>

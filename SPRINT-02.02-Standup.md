@@ -2,7 +2,7 @@
 <h3>Meeting Date: 10/31/23 🎃 | Team Members Present: Anna, Emily, Kaibry, and Weston | Location: in class</h3>
 
 <br>
-<b>⭐ What We Did in Meeting: ⭐ </b> <br>
+<b>⭐ What We Did in Meeting: ⭐ </b> <br> <br>
 * Went over product layout <br>
 * Looked at how the tabs worked on other repos (recommended for us to use data-bs-toggle, & make sure to add all the scripts and tags) <br>
 * Brainstormed which data to use in the database <br>
@@ -11,7 +11,7 @@
 * Went over MongoDB and added new field 'email' to db <br>
 
 <br>
-<b>⭐ Ideas for Product: ⭐ <b><br>
+<b>⭐ Ideas for Product: ⭐ <b> <br> <br>
 * Instead of using radio choices, look at using cards. The page can consist of 5 cards (or however many inventory options) and each card can contain the photo and information of the product. <br>
 * Make sure to add the endpoint of /submitOrder to app.js ➡️ then redirect to a confirmation page <br>
 * Display all orders on one page.. admin page? <br>

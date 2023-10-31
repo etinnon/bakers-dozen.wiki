@@ -24,7 +24,7 @@ Location: in class</h3>
 
 <br>
 <b>💡The crucial page is the order information being saved into the database💡</b><br>
-*The selection can include: Customer Name, Product, Price, Date, Time Etc <br>
+*The selection can include: Customer Name, Product, Price, Date, Time, Etc <br>
 
 
 

@@ -4,8 +4,7 @@
 <br>
 ⭐ ## What We Did in Meeting: ⭐ <br>
 * Went over product layout <br>
-* Looked at how the tabs worked on other repos (recommended for us to use ```data-bs-toggle```) <br>
-> Make sure to add all the scripts and tags ⬆️ <br>
+* Looked at how the tabs worked on other repos (recommended for us to use data-bs-toggle, & make sure to add all the scripts and tags) <br>
 * Brainstormed which data to use in the database <br>
 * Killed the submit onclick button <br>
 * Added /submitOrder <br>
@@ -18,13 +17,13 @@
 * Display all orders on one page.. admin page? <br>
 * Add inventory type, price, size, etc to our page ➡️ can be hard-coded <br>
 * Focus on the "ORDER FORM" being connected to the database, not the inventory <br>
-* **The crucial page is the order information being saved into the database** <br>
-The selection can include: <br>
-* Customer Name <br>
-* Product <br>
-* Price <br>
-* Date <br>
-* Time <br>
-* Etc <br>
+* With the order form, pull the rest of the data and send text. <br>
+* Submit a confirmation message that provides some response for the user completing the form. <br>
+
+<br>
+❗*** The crucial page is the order information being saved into the database***❗ <br>
+*The selection can include: Customer Name, Product, Price, Date, Time Etc <br>
+
+
 
 

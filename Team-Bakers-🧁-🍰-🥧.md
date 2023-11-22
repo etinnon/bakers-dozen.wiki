@@ -14,8 +14,8 @@ Our team consists of some awesome devs:
 ### 🌟 Fun Facts About Our Team 🌟 
 * We all graduate in December!
 * Weston, Kaibry, and Anna are all CIS majors!
+* Emily is an IT major!
 * Other [https://learningstylequiz.com/]
-* Things
 * Anna has a bakery! (inspo for our product)
 
 

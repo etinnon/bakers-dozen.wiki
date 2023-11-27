@@ -2,20 +2,19 @@
 
 Our team consists of some awesome devs:  
 
-1️⃣: Weston Humphries
+1️⃣: Weston Humphries - Enneagram 1
 
-2️⃣: Kaibry Southern
+2️⃣: Kaibry Southern - Enneagram 7
 
-3️⃣: Anna Stokes
+3️⃣: Anna Stokes - Enneagram 3
 
-4️⃣: Emily Tinnon
+4️⃣: Emily Tinnon - Enneagram 9
 
 
 ### 🌟 Fun Facts About Our Team 🌟 
 * We all graduate in December!
 * Weston, Kaibry, and Anna are all CIS majors!
 * Emily is an IT major!
-* Other [https://learningstylequiz.com/]
 * Anna has a bakery! (inspo for our product)
 
 

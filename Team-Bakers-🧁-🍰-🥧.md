@@ -4,7 +4,7 @@ Our team consists of some awesome devs:
 
 1️⃣: Weston Humphries - Enneagram 1
 
-2️⃣: Kaibry Southern - Enneagram 7
+2️⃣: Kaibry Southern - Enneagram 1
 
 3️⃣: Anna Stokes - Enneagram 3
 
